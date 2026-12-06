@@ -4,10 +4,22 @@
     "name": "Ethan Sim",
     "intro": "AI and systems builder. NTU Turing AI Scholar, ex-GovTech cybersecurity engineer and hackathon regular.",
     "facts": [
-      ["status", "national service"],
-      ["next", "ntu dsai, aug 2027"],
-      ["based", "singapore"],
-      ["cert", "gcp ml engineer"]
+      [
+        "status",
+        "national service"
+      ],
+      [
+        "next",
+        "ntu dsai, aug 2027"
+      ],
+      [
+        "based",
+        "singapore"
+      ],
+      [
+        "cert",
+        "gcp ml engineer"
+      ]
     ]
   },
   "featured": [
@@ -23,12 +35,32 @@
       "motif": "scan"
     },
     {
+      "name": "lore",
+      "event": "Singapore-India Hackathon 2026",
+      "result": "4th, top 5",
+      "date": "Nov 2026",
+      "figure": "fig. 2  one memory per account",
+      "description": "Sales intelligence for Singtel: cited customer memory that flags upsells from Ops reports the same day.",
+      "stack": "Python · FastAPI · pgvector · MCP",
+      "motif": "graph"
+    },
+    {
+      "name": "cambridge-battlecode",
+      "event": "Cambridge Battlecode 2026",
+      "result": "#22 of 821, top 3%",
+      "date": "Nov 2026",
+      "figure": "fig. 3  three lanes, two bases",
+      "description": "Autonomous bots for a MOBA-style strategy game, with per-map tactics and a JAX copy of the engine for RL.",
+      "stack": "Python · C++ · Rust · JAX",
+      "motif": "arena"
+    },
+    {
       "name": "seer",
       "event": "TikTok TechJam 2026",
-      "result": "97.3% acc, unseen generators",
+      "result": "SOTA at 302M params",
       "date": "2026",
-      "figure": "fig. 2  per-patch AI heatmap",
-      "description": "Spots AI-generated images with a fine-tuned DINOv3 ViT-L and a heatmap of where the fake parts are.",
+      "figure": "fig. 4  per-patch AI heatmap",
+      "description": "Detects AI-generated images with per-patch heatmaps. 3rd on NTIRE 2026 robust AUROC at 302M params; the rest are 7B.",
       "stack": "PyTorch · DINOv3 · Next.js",
       "url": "https://github.com/wuglenn/tiktok-techjam-2026",
       "motif": "heatmap"
@@ -38,7 +70,7 @@
       "event": "Cerebras speed bounty",
       "result": "1,606 tok/s mean",
       "date": "Nov 2026",
-      "figure": "fig. 3  tokens out, per second",
+      "figure": "fig. 5  tokens out, per second",
       "description": "A Christmas shopping agent on Kimi K3.1 and Cerebras, shaped so most of its output tokens are copies.",
       "stack": "OpenClaw · MCP · Kimi K3.1",
       "url": "https://github.com/simethan/santas-speedy-shopper",
@@ -48,7 +80,7 @@
       "name": "firetogether",
       "event": "personal project",
       "date": "Sep 2026",
-      "figure": "fig. 4  yours, mine, ours",
+      "figure": "fig. 6  yours, mine, ours",
       "description": "Couples' finance app: split shared expenses, budget with envelopes and save toward goals together.",
       "stack": "Next.js · React · Supabase · Tailwind",
       "url": "https://github.com/simethan/firetogether",
@@ -88,12 +120,67 @@
     }
   ],
   "stack": [
-    { "label": "languages", "items": ["Python", "TypeScript", "JavaScript", "C++", "SQL"] },
-    { "label": "ml", "items": ["PyTorch", "Transformers", "scikit-learn", "TensorFlow", "pandas", "NumPy"] },
-    { "label": "llms + agents", "items": ["Gemini", "OpenAI", "MCP", "SEA-LION", "MuJoCo"] },
-    { "label": "web", "items": ["Next.js", "React", "Node.js", "Tailwind", "Supabase", "PostgreSQL"] },
-    { "label": "cloud + ops", "items": ["AWS", "Google Cloud", "Azure", "Terraform", "CI/CD", "Vercel"] },
-    { "label": "security + data", "items": ["Elastic", "Kibana", "Tableau"] }
+    {
+      "label": "languages",
+      "items": [
+        "Python",
+        "TypeScript",
+        "JavaScript",
+        "C++",
+        "SQL"
+      ]
+    },
+    {
+      "label": "ml",
+      "items": [
+        "PyTorch",
+        "Transformers",
+        "scikit-learn",
+        "TensorFlow",
+        "pandas",
+        "NumPy"
+      ]
+    },
+    {
+      "label": "llms + agents",
+      "items": [
+        "Gemini",
+        "OpenAI",
+        "MCP",
+        "SEA-LION",
+        "MuJoCo"
+      ]
+    },
+    {
+      "label": "web",
+      "items": [
+        "Next.js",
+        "React",
+        "Node.js",
+        "Tailwind",
+        "Supabase",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "label": "cloud + ops",
+      "items": [
+        "AWS",
+        "Google Cloud",
+        "Azure",
+        "Terraform",
+        "CI/CD",
+        "Vercel"
+      ]
+    },
+    {
+      "label": "security + data",
+      "items": [
+        "Elastic",
+        "Kibana",
+        "Tableau"
+      ]
+    }
   ],
   "log": {
     "experience": [
@@ -114,18 +201,56 @@
       }
     ],
     "awards": [
-      { "when": "2026", "title": "4th, Hebbian × Gemini Robotics Hackathon" },
-      { "when": "2026", "title": "NTU Turing AI Scholarship" },
-      { "when": "2026", "title": "Best Pre-University Hack, Hack&Roll" },
-      { "when": "2026", "title": "Finalist, Build for Impact Hackathon" },
-      { "when": "2025", "title": "Honourable Mention, HackOMania" },
-      { "when": "2025", "title": "NCS Prize" },
-      { "when": "2024", "title": "2nd, IMDA Solid Pods Hackathon" },
-      { "when": "cert", "title": "Google Professional ML Engineer" }
+      {
+        "when": "2026",
+        "title": "4th, Hebbian × Gemini Robotics Hackathon"
+      },
+      {
+        "when": "2026",
+        "title": "4th (top 5), Singapore-India Hackathon"
+      },
+      {
+        "when": "2026",
+        "title": "#22 of 821 (top 3%), Cambridge Battlecode"
+      },
+      {
+        "when": "2026",
+        "title": "NTU Turing AI Scholarship"
+      },
+      {
+        "when": "2026",
+        "title": "Best Pre-University Hack, Hack&Roll"
+      },
+      {
+        "when": "2026",
+        "title": "Finalist, Build for Impact Hackathon"
+      },
+      {
+        "when": "2025",
+        "title": "Honourable Mention, HackOMania"
+      },
+      {
+        "when": "2025",
+        "title": "NCS Prize"
+      },
+      {
+        "when": "2024",
+        "title": "2nd, IMDA Solid Pods Hackathon"
+      },
+      {
+        "when": "cert",
+        "title": "Google Professional ML Engineer"
+      }
     ]
   },
   "links": [
-    { "label": "simethan.vercel.app", "url": "https://simethan.vercel.app" },
-    { "label": "linkedin", "url": "https://www.linkedin.com/in/simethan" }
+    {
+      "label": "simethan.vercel.app",
+      "url": "https://simethan.vercel.app"
+    },
+    {
+      "label": "linkedin",
+      "url": "https://www.linkedin.com/in/simethan"
+    }
   ]
 }

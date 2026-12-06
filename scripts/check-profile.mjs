@@ -3,7 +3,7 @@
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
-export const MOTIFS = ['scan', 'heatmap', 'stream', 'venn'];
+export const MOTIFS = ['scan', 'graph', 'arena', 'heatmap', 'stream', 'venn'];
 
 export function validateConfig(config) {
   const errors = [];
@@ -35,11 +35,14 @@ export function validateConfig(config) {
     }
   });
 
-  list(config.featured, 'featured', 4, 4).forEach((project, i) => {
+  const featured = list(config.featured, 'featured', 2, 8);
+  if (featured.length % 2 !== 0) errors.push('featured must have an even number of entries (two cards per row)');
+  featured.forEach((project, i) => {
     const at = `featured[${i}]`;
     for (const key of ['name', 'event', 'date', 'description', 'stack', 'figure']) text(project?.[key], `${at}.${key}`);
     optionalText(project?.result, `${at}.result`);
-    url(project?.url, `${at}.url`);
+    // url is optional: leave it out for a private repo, and the card isn't a link.
+    if (project?.url !== undefined) url(project.url, `${at}.url`);
     if (!MOTIFS.includes(project?.motif)) errors.push(`${at}.motif must be one of ${MOTIFS.join(', ')}`);
   });
 
@@ -57,7 +60,7 @@ export function validateConfig(config) {
   list(log.experience, 'log.experience', 1, 6).forEach((entry, i) => {
     for (const key of ['when', 'title', 'detail']) text(entry?.[key], `log.experience[${i}].${key}`);
   });
-  list(log.awards, 'log.awards', 1, 10).forEach((entry, i) => {
+  list(log.awards, 'log.awards', 1, 12).forEach((entry, i) => {
     for (const key of ['when', 'title']) text(entry?.[key], `log.awards[${i}].${key}`);
   });
 
