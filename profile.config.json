@@ -1,0 +1,131 @@
+{
+  "username": "simethan",
+  "profile": {
+    "name": "Ethan Sim",
+    "intro": "AI and systems builder. NTU Turing AI Scholar, ex-GovTech cybersecurity engineer and hackathon regular.",
+    "facts": [
+      ["status", "national service"],
+      ["next", "ntu dsai, aug 2027"],
+      ["based", "singapore"],
+      ["cert", "gcp ml engineer"]
+    ]
+  },
+  "featured": [
+    {
+      "name": "object-scanner",
+      "event": "Hebbian × Gemini Robotics",
+      "result": "4th place, finals",
+      "date": "Nov 2026",
+      "figure": "fig. 1  real → model",
+      "description": "A robot agent that pokes real objects with an SO-101 arm, then writes interactive MuJoCo twins of them.",
+      "stack": "Python · Gemini · MuJoCo · Blender",
+      "url": "https://github.com/SY-Chai/object-scanner",
+      "motif": "scan"
+    },
+    {
+      "name": "seer",
+      "event": "TikTok TechJam 2026",
+      "result": "97.3% acc, unseen generators",
+      "date": "2026",
+      "figure": "fig. 2  per-patch AI heatmap",
+      "description": "Spots AI-generated images with a fine-tuned DINOv3 ViT-L and a heatmap of where the fake parts are.",
+      "stack": "PyTorch · DINOv3 · Next.js",
+      "url": "https://github.com/wuglenn/tiktok-techjam-2026",
+      "motif": "heatmap"
+    },
+    {
+      "name": "santas-speedy-shopper",
+      "event": "Cerebras speed bounty",
+      "result": "1,606 tok/s mean",
+      "date": "Nov 2026",
+      "figure": "fig. 3  tokens out, per second",
+      "description": "A Christmas shopping agent on Kimi K3.1 and Cerebras, shaped so most of its output tokens are copies.",
+      "stack": "OpenClaw · MCP · Kimi K3.1",
+      "url": "https://github.com/simethan/santas-speedy-shopper",
+      "motif": "stream"
+    },
+    {
+      "name": "firetogether",
+      "event": "personal project",
+      "date": "Sep 2026",
+      "figure": "fig. 4  yours, mine, ours",
+      "description": "Couples' finance app: split shared expenses, budget with envelopes and save toward goals together.",
+      "stack": "Next.js · React · Supabase · Tailwind",
+      "url": "https://github.com/simethan/firetogether",
+      "motif": "venn"
+    }
+  ],
+  "more": [
+    {
+      "name": "eatla",
+      "description": "AI fridge companion: receipts in, SEA-LION recipes out",
+      "tag": "finalist, build for impact 2026",
+      "url": "https://github.com/jovantan88/Build-For-Impact-Hackathon-2026"
+    },
+    {
+      "name": "ongod",
+      "description": "Reddit extension and map for meeting your subreddit IRL",
+      "tag": "honourable mention, hackomania 2025",
+      "url": "https://github.com/jovantan88/HackOMania-Ongod"
+    },
+    {
+      "name": "wdcgan-alp",
+      "description": "Wasserstein DCGAN with an adversarial Lipschitz penalty, on CIFAR-10",
+      "tag": "generative models",
+      "url": "https://simethan.vercel.app"
+    },
+    {
+      "name": "codet5p-lora",
+      "description": "LoRA fine-tuning of CodeT5p to generate JavaScript",
+      "tag": "transformers",
+      "url": "https://simethan.vercel.app"
+    },
+    {
+      "name": "dqn-ddpg",
+      "description": "DQN and DDPG agents for OpenAI Gym control tasks such as Pendulum",
+      "tag": "reinforcement learning",
+      "url": "https://simethan.vercel.app"
+    }
+  ],
+  "stack": [
+    { "label": "languages", "items": ["Python", "TypeScript", "JavaScript", "C++", "SQL"] },
+    { "label": "ml", "items": ["PyTorch", "Transformers", "scikit-learn", "TensorFlow", "pandas", "NumPy"] },
+    { "label": "llms + agents", "items": ["Gemini", "OpenAI", "MCP", "SEA-LION", "MuJoCo"] },
+    { "label": "web", "items": ["Next.js", "React", "Node.js", "Tailwind", "Supabase", "PostgreSQL"] },
+    { "label": "cloud + ops", "items": ["AWS", "Google Cloud", "Azure", "Terraform", "CI/CD", "Vercel"] },
+    { "label": "security + data", "items": ["Elastic", "Kibana", "Tableau"] }
+  ],
+  "log": {
+    "experience": [
+      {
+        "when": "2024 – 2025",
+        "title": "GovTech Singapore",
+        "detail": "Cybersecurity engineer intern. Monitored 9,000+ government endpoints, built Elastic anomaly alerts, automated with Terraform + CI/CD."
+      },
+      {
+        "when": "from 2027",
+        "title": "Nanyang Technological University",
+        "detail": "BSc Data Science & AI, Turing AI Scholars Programme."
+      },
+      {
+        "when": "2022 – 2025",
+        "title": "Singapore Polytechnic",
+        "detail": "Diploma with Merit, Applied AI & Analytics. cGPA 3.98 / 4.0."
+      }
+    ],
+    "awards": [
+      { "when": "2026", "title": "4th, Hebbian × Gemini Robotics Hackathon" },
+      { "when": "2026", "title": "NTU Turing AI Scholarship" },
+      { "when": "2026", "title": "Best Pre-University Hack, Hack&Roll" },
+      { "when": "2026", "title": "Finalist, Build for Impact Hackathon" },
+      { "when": "2025", "title": "Honourable Mention, HackOMania" },
+      { "when": "2025", "title": "NCS Prize" },
+      { "when": "2024", "title": "2nd, IMDA Solid Pods Hackathon" },
+      { "when": "cert", "title": "Google Professional ML Engineer" }
+    ]
+  },
+  "links": [
+    { "label": "simethan.vercel.app", "url": "https://simethan.vercel.app" },
+    { "label": "linkedin", "url": "https://www.linkedin.com/in/simethan" }
+  ]
+}

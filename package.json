@@ -1,0 +1,13 @@
+{
+  "name": "simethan-profile",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/check-profile.mjs",
+    "build": "node scripts/build-profile.mjs",
+    "preview": "PROFILE_PREVIEW=1 node scripts/build-profile.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
