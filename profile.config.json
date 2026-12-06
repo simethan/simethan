@@ -68,6 +68,18 @@
   ],
   "more": [
     {
+      "name": "santas-speedy-shopper",
+      "description": "Shopping agent tuned for raw decode speed on Kimi + Cerebras",
+      "tag": "1,606 tok/s, speed bounty",
+      "url": "https://github.com/simethan/santas-speedy-shopper"
+    },
+    {
+      "name": "firetogether",
+      "description": "Couples' finance app: shared expenses, envelope budgets, savings goals",
+      "tag": "personal project",
+      "url": "https://github.com/simethan/firetogether"
+    },
+    {
       "name": "eatla",
       "description": "AI fridge companion: receipts in, SEA-LION recipes out",
       "tag": "finalist, build for impact 2026",

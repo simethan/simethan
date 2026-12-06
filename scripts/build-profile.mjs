@@ -673,11 +673,14 @@ function card(project) {
   });
 }
 
-function moreRow(project) {
+/** `column` is where descriptions start, shared by every row so they line up. */
+function moreRow(project, column) {
   const height = 44;
   const tagWidth = measure(project.tag, 11, 'mono');
-  let body = mono(16, 27, fit(project.name, 136, 13, 'mono'), { size: 13, fill: C.text });
-  body += sans(168, 27, fit(project.description, WIDTH - 168 - tagWidth - 48, 14), { size: 14, fill: C.muted });
+  const room = WIDTH - column - tagWidth - 40;
+  if (measure(project.description, 14) > room) console.warn(`  "${project.name}" description cut to fit`);
+  let body = mono(16, 27, project.name, { size: 13, fill: C.text });
+  body += sans(column, 27, fit(project.description, room, 14), { size: 14, fill: C.muted });
   body += mono(WIDTH - 16, 27, project.tag, { anchor: 'end' });
   return svg({ width: WIDTH, height, title: `${project.name}: ${project.description}`, faces: ['sans', 'mono'], body });
 }
@@ -782,7 +785,8 @@ const write = (file, content) => {
 
 write('header.svg', header(config, history));
 config.featured.forEach((project, i) => write(`card-${i + 1}.svg`, card(project)));
-config.more.forEach((project, i) => write(`more-${i + 1}.svg`, moreRow(project)));
+const moreColumn = Math.max(168, Math.ceil(16 + Math.max(...config.more.map(p => measure(p.name, 13, 'mono'))) + 28));
+config.more.forEach((project, i) => write(`more-${i + 1}.svg`, moreRow(project, moreColumn)));
 write('stack.svg', stackPanel(config.stack));
 const logs = logPanels(config.log);
 write('experience.svg', logs.experience);
