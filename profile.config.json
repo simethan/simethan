@@ -68,7 +68,7 @@
   ],
   "more": [
     {
-      "name": "santas-speedy-shopper",
+      "name": "cerebras-hackathon",
       "description": "Shopping agent tuned for raw decode speed on Kimi + Cerebras",
       "tag": "1,606 tok/s, speed bounty",
       "url": "https://github.com/simethan/santas-speedy-shopper"
