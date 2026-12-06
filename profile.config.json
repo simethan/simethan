@@ -64,27 +64,6 @@
       "stack": "PyTorch · DINOv3 · Next.js",
       "url": "https://github.com/wuglenn/tiktok-techjam-2026",
       "motif": "heatmap"
-    },
-    {
-      "name": "santas-speedy-shopper",
-      "event": "Cerebras speed bounty",
-      "result": "1,606 tok/s mean",
-      "date": "Nov 2026",
-      "figure": "fig. 5  tokens out, per second",
-      "description": "A Christmas shopping agent on Kimi K3.1 and Cerebras, shaped so most of its output tokens are copies.",
-      "stack": "OpenClaw · MCP · Kimi K3.1",
-      "url": "https://github.com/simethan/santas-speedy-shopper",
-      "motif": "stream"
-    },
-    {
-      "name": "firetogether",
-      "event": "personal project",
-      "date": "Sep 2026",
-      "figure": "fig. 6  yours, mine, ours",
-      "description": "Couples' finance app: split shared expenses, budget with envelopes and save toward goals together.",
-      "stack": "Next.js · React · Supabase · Tailwind",
-      "url": "https://github.com/simethan/firetogether",
-      "motif": "venn"
     }
   ],
   "more": [
